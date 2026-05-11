@@ -3,13 +3,12 @@
 Este repositório contém a entrega final para a avaliação N2 da disciplina de Testes de Software.
 
 **Integrantes:**
-- [Nome do Integrante 1]
-- [Nome do Integrante 2]
-- [Nome do Integrante 3]
-- [Nome do Integrante 4]
+- Daniel Douglas
+- Jose Carlos Vaz Felipe
+- Lucas Alves dos Reis
 
 ## Descrição da Proposta
-O sistema "Super" é uma aplicação de gestão de varejo focado em pequenos supermercados. Ele permite o cadastro e controle de **Clientes** e **Produtos**, além de gerenciar **Usuários** do sistema com autenticação segura.
+O sistema "Super" é uma aplicação de gestão de varejo focado em pequenos supermercados. Ele permite o cadastro e controle de **Clientes** e **Produtos**, além de gerenciar **Usuários** do sistema com autenticação segura.git 
 
 A arquitetura segue o modelo Cliente-Servidor (Full Stack).
 
