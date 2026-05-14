@@ -6,6 +6,7 @@ Este repositório contém a entrega final para a avaliação N2 da disciplina de
 - Daniel Douglas
 - Jose Carlos Vaz Felipe
 - Lucas Alves dos Reis
+- Pedro Henrique Spindola
 
 ## Descrição da Proposta
 O sistema "Super" é uma aplicação de gestão de varejo focado em pequenos supermercados. Ele permite o cadastro e controle de **Clientes** e **Produtos**, além de gerenciar **Usuários** do sistema com autenticação segura.git 
@@ -69,3 +70,8 @@ A arquitetura segue o modelo Cliente-Servidor (Full Stack).
    ```bash
    mvn test
    ```
+
+## Vídeo Demonstrativo
+Confira a execução do sistema e dos testes no vídeo abaixo:
+
+https://github.com/josekavf/testesn2/blob/master/demostracao_n2_ts.mp4
